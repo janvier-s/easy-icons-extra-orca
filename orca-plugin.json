@@ -1,0 +1,48 @@
+{
+  "$schema": "https://raw.githubusercontent.com/stablyai/orca/main/docs/schemas/plugins/orca-plugin.v2.schema.json",
+  "manifestVersion": 2,
+  "id": "easy-icons-extra",
+  "name": "Easy Icons Extra",
+  "version": "1.0.0",
+  "execution": "data",
+  "description": "The Easy Icons set with wider file type coverage, including niche and modern languages.",
+  "author": {
+    "name": "Janvier",
+    "url": "https://github.com/janvier-s"
+  },
+  "repository": "https://github.com/janvier-s/easy-icons-extra-orca",
+  "homepage": "https://github.com/janvier-s/easy-icons-extra-orca#readme",
+  "license": "MIT",
+  "icon": "images/icon.png",
+  "cover": {
+    "path": "images/cover.png",
+    "alt": "Eight large icons for Zig, Gleam, Roc, MoonBit, Mojo, Koka, Lean and Agda files."
+  },
+  "screenshots": [
+    {
+      "path": "images/screenshot-dark.png",
+      "alt": "Niche and modern language icons on a dark theme.",
+      "caption": "Niche and modern languages",
+      "theme": "dark"
+    },
+    {
+      "path": "images/screenshot-light.png",
+      "alt": "Niche and modern language icons on a light theme.",
+      "caption": "The same on a light theme",
+      "theme": "light"
+    }
+  ],
+  "engines": {
+    "orca": ">=1.4.246"
+  },
+  "contributes": {
+    "iconThemes": [
+      {
+        "id": "extra",
+        "title": "Easy Icons Extra",
+        "path": "theme.json"
+      }
+    ]
+  },
+  "capabilities": []
+}
